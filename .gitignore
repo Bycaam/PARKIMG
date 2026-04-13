@@ -1,0 +1,39 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Base de datos
+*.db
+*.sqlite
+
+# Archivos compilados
+dist/
+build/
+*.spec
+
+# Archivos temporales de imágenes
+temp_*.png
+cierre_caja.png
+factura_salida.png
+ticket_entrada.png
+
+# Reportes locales
+Reporte_*.xlsx
+cierre.xlsx
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
